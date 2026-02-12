@@ -31,8 +31,10 @@
     "commander": "^12.1.0",
     "conf": "^15.1.0",
     "dotenv": "^16.4.7",
+    "enquirer": "^2.4.1",
     "inquirer": "^12.3.0",
-    "simple-git": "^3.27.0"
+    "simple-git": "^3.27.0",
+    "terminal-kit": "^3.1.2"
   },
   "devDependencies": {
     "@types/conf": "^2.1.0",

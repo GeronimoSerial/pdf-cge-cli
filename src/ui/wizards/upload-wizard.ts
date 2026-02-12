@@ -1,5 +1,6 @@
 import { fileSelector } from '../components/file-selector.js';
 import { folderTreeSelector } from '../components/folder-tree.js';
+import { interactiveEditor } from '../components/interactive-editor.js';
 import { GeminiService } from '../../services/gemini.js';
 import { preferences } from '../../config/preferences.js';
 import {
@@ -231,40 +232,32 @@ export async function uploadWizard() {
     }
 
     if (suggestionAction === 'edit') {
-      console.log(chalk.cyan('\n✏️  Modo edición:'));
+      console.log(chalk.cyan('\n✏️  Modo edición interactivo:'));
+      console.log(chalk.gray('   ← → : Mover cursor | Caracteres: Escribir'));
       console.log(
-        chalk.gray('   Presiona Enter para mantener el valor actual\n'),
+        chalk.gray('   Backspace/Delete : Borrar | Enter : Guardar\n'),
       );
 
-      const edits = await inquirer.prompt([
-        {
-          type: 'input',
-          name: 'title',
-          message: `Título ${chalk.gray('(Enter = ' + suggestion.title + ')')}:`,
-          default: suggestion.title,
-          validate: (input) =>
-            input.trim().length >= 3 || 'Mínimo 3 caracteres',
-        },
-        {
-          type: 'input',
-          name: 'description',
-          message: `Descripción ${chalk.gray('(Enter = ' + suggestion.description.substring(0, 50) + '...)')}:`,
-          default: suggestion.description,
-          validate: (input) =>
-            input.trim().length >= 10 || 'Mínimo 10 caracteres',
-        },
+      // Editar título con editor interactivo
+      finalTitle = await interactiveEditor(suggestion.title, '📌 Título');
+
+      // Editar descripción con editor interactivo
+      finalDescription = await interactiveEditor(
+        suggestion.description,
+        '📝 Descripción',
+      );
+
+      // Tipo se selecciona de lista (no necesita edición carácter por carácter)
+      const { selectedType } = await inquirer.prompt([
         {
           type: 'list',
-          name: 'type',
-          message: 'Tipo de documento:',
+          name: 'selectedType',
+          message: '🏷️  Tipo de documento:',
           choices: VALID_TYPES,
           default: suggestion.suggestedType,
         },
       ]);
-
-      finalTitle = edits.title;
-      finalDescription = edits.description;
-      finalType = edits.type;
+      finalType = selectedType;
 
       // Mostrar resumen de cambios
       const titleChanged = finalTitle !== suggestion.title;

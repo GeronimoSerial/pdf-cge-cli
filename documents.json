@@ -1,0 +1,544 @@
+{
+  "documents": [
+    {
+      "id": "8",
+      "title": "Constitución Nacional Argentina - Norma Fundamental",
+      "description": "Establece la organización del Estado y los derechos y garantías de los ciudadanos.",
+      "category": "normativas",
+      "type": "constitución",
+      "date": "01/05/1853",
+      "downloadUrl": "https://geronimoserial.github.io/pdf-cge/Constituci%C3%B3n%20de%20la%20Naci%C3%B3n.pdf"
+    },
+    {
+      "id": "9",
+      "title": "Constitución de la Provincia de Corrientes - Norma Fundamental",
+      "description": "Establece la organización del Estado provincial y los derechos de sus ciudadanos.",
+      "category": "normativas",
+      "type": "constitución",
+      "date": "13/12/2007",
+      "downloadUrl": "https://geronimoserial.github.io/pdf-cge/Constitución%20Provincial.pdf"
+    },
+    {
+      "id": "10",
+      "title": "Ley 26.206 - Ley de Educación Nacional",
+      "description": "Establece la estructura, principios y objetivos del sistema educativo nacional.",
+      "category": "normativas",
+      "type": "ley",
+      "date": "14/12/2006",
+      "downloadUrl": "https://geronimoserial.github.io/pdf-cge/Ley%20Nacional%20de%20Educación%20N°%2026.206-06.pdf"
+    },
+    {
+      "id": "11",
+      "title": "Ley 6475/18 - Ley Provincial de Educación",
+      "description": "Regula el sistema educativo de la provincia de Corrientes en concordancia con la normativa nacional.",
+      "category": "normativas",
+      "type": "ley",
+      "date": "21/12/2018",
+      "downloadUrl": "https://geronimoserial.github.io/pdf-cge/Ley%20Provincial%20de%20Educación%20N°%206475-18..pdf"
+    },
+    {
+      "id": "12",
+      "title": "Ley 3723 - Estatuto del Docente",
+      "description": "Norma que regula los derechos, deberes y condiciones laborales del personal docente en Corrientes.",
+      "category": "normativas",
+      "type": "ley",
+      "date": "10/12/1983",
+      "downloadUrl": "https://geronimoserial.github.io/pdf-cge/Estatuto%20del%20Docente.pdf"
+    },
+    {
+      "id": "13",
+      "title": "Ley 4067 - Estatuto del Empleado Público",
+      "description": "Regula los derechos, obligaciones y régimen laboral del personal público provincial.",
+      "category": "normativas",
+      "type": "ley",
+      "date": "15/06/1985",
+      "downloadUrl": "https://geronimoserial.github.io/pdf-cge/Estatuto%20del%20Empleado%20Público.pdf"
+    },
+    {
+      "id": "14",
+      "title": "Instructivo de Asamblea de Interinatos y Suplencias",
+      "description": "Guía oficial sobre el procedimiento para cubrir cargos docentes interinos y suplentes.",
+      "category": "guias",
+      "type": "instructivo",
+      "date": "01/02/2023",
+      "downloadUrl": "https://geronimoserial.github.io/pdf-cge/Instructivo%20de%20Asamblea.pdf"
+    },
+    {
+      "id": "15",
+      "title": "Disposición H N° 7/24 - Reglamento de Asambleas de Interinatos y Suplencias",
+      "description": "Reconoce la validez legal del reglamento vigente para la cobertura de interinatos y suplencias docentes.",
+      "category": "normativas",
+      "type": "disposición",
+      "date": "15/02/2024",
+      "downloadUrl": "https://geronimoserial.github.io/pdf-cge/Disposicion.%20H%20N°%207-24.pdf"
+    },
+    {
+      "id": "16",
+      "title": "Reglamento de Asamblea de Designación de Interinos y Suplentes",
+      "description": "Detalla el procedimiento para la designación de interinos y suplentes en establecimientos educativos de la provincia.",
+      "category": "guias",
+      "type": "reglamento",
+      "date": "01/02/2024",
+      "downloadUrl": "https://geronimoserial.github.io/pdf-cge/Reglamento%20de%20Asamblea%20de%20Designacion%20de%20Interinos%20y%20Suplentes.pdf"
+    },
+    {
+      "id": "17",
+      "title": "Resolución CFE N° 311-16 - Promoción, Acreditación, Certificación y Titulación de Estudiantes con Discapacidad",
+      "description": "Establece los lineamientos para la promoción, acreditación, certificación y titulación de estudiantes con discapacidad en el sistema educativo.",
+      "category": "normativas",
+      "type": "resolución",
+      "date": "06/12/2016",
+      "downloadUrl": "https://geronimoserial.github.io/pdf-cge/Resolución%20CFE%20N°%20311-16%20-%20“Promoción%2C%20Acreditación%2C%20Certificación%20y%20%20Titulación%20de%20estudiantes%20con%20discapacidad”.pdf"
+    },
+    {
+      "id": "18",
+      "title": "Resolución Ministerial N° 284/15 - Criterios Organizativos de la Modalidad EDyH",
+      "description": "Define criterios organizativos para la modalidad Educación Domiciliaria y Hospitalaria en los niveles Inicial y Primario.",
+      "category": "normativas",
+      "type": "resolución",
+      "date": "03/11/2015",
+      "downloadUrl": "https://geronimoserial.github.io/pdf-cge/Res.%20Min.%20Nº%20284-15%20Criterios%20organizativos%20de%20la%20Modalidad%20EDyH%20Nivel%20Inicial%20y%20Primario.pdf"
+    },
+    {
+      "id": "19",
+      "title": "Ley 26.061 - Protección Integral de Derechos de Niñas, Niños y Adolescentes",
+      "description": "Establece el marco legal para la protección integral de los derechos de niñas, niños y adolescentes en Argentina.",
+      "category": "normativas",
+      "type": "ley",
+      "date": "26/10/2005",
+      "downloadUrl": "https://geronimoserial.github.io/pdf-cge/Ley%20Nacional%20de%20Protección%20Integral%20de%20Niños%20Niñas%20y%20Adolescentes%20N°%2026.061..pdf"
+    },
+    {
+      "id": "20",
+      "title": "Ley 6516 - Violencia en el Ámbito Escolar",
+      "description": "Establece medidas para la prevención, abordaje y erradicación de la violencia en contextos escolares en la provincia de Corrientes.",
+      "category": "normativas",
+      "type": "ley",
+      "date": "12/12/2019",
+      "downloadUrl": "https://geronimoserial.github.io/pdf-cge/Ley%20N°%206516-19%20Violencia%20en%20el%20Ámbito%20Escolar.pdf"
+    },
+    {
+      "id": "21",
+      "title": "Resolución N° 4905 - Reglamento Interno de Escuelas  ",
+      "description": "Establece el reglamento interno que rige la organización y el funcionamiento de las instituciones educativas.",
+      "category": "normativas",
+      "type": "resolución",
+      "date": "15/11/2025",
+      "downloadUrl": "https://consejogeneralctes.github.io/pdf-cge/Resolucion_N%C2%B0_4905-25_Reglamento_Interno_de_Escuelas.pdf"
+    },
+    {
+      "id": "23",
+      "title": "Decreto 2837/95 - Circular 9/96 - Reglamento de Abanderados y Escoltas",
+      "description": "Establece los criterios y procedimientos para la designación de abanderados y escoltas en instituciones educativas.",
+      "category": "normativas",
+      "type": "Reglamento",
+      "date": "12/04/1996",
+      "downloadUrl": "https://geronimoserial.github.io/pdf-cge/pdf-circular-9-96-dto-2837-95_compress.pdf"
+    },
+    {
+      "id": "24",
+      "title": "Resolución M° 2930/07 y Decreto 3415/22 - Uso de la Bandera del Ejército de los Andes",
+      "description": "Reglamenta el uso ceremonial de la Bandera del Ejército de los Andes en instituciones educativas.",
+      "category": "normativas",
+      "type": "Resolución y Decreto",
+      "date": "20/06/2015",
+      "downloadUrl": "https://geronimoserial.github.io/pdf-cge/Resolución%20M%20–%20N°%20293007%20–%20Dto.%20341522%20uso%20Bandera%20del%20Ejército%20de%20los%20Andes.pdf"
+    },
+    {
+      "id": "25",
+      "title": "Resolución N° 1434/14 - Bandera de la Ciudad de Corrientes",
+      "description": "Establece el uso y características de la Bandera Oficial de la Ciudad de Corrientes en actos escolares.",
+      "category": "normativas",
+      "type": "resolución",
+      "date": "26/06/2014",
+      "downloadUrl": "https://geronimoserial.github.io/pdf-cge/Resolución%20N°%20143414%20de%20la%20Bandera%20de%20la%20Ciudad%20de%20Corrientes..pdf"
+    },
+    {
+      "id": "27",
+      "title": "Resolución N° 224/2006 - Carga Horaria de Talleres y Servicios Escolares",
+      "description": "Establece la carga horaria para talleres de computación, gabinetes psicopedagógicos y servicios odontológicos en instituciones educativas.",
+      "category": "normativas",
+      "type": "resolución",
+      "date": "15/03/2006",
+      "downloadUrl": "https://geronimoserial.github.io/pdf-cge/Resolución%20224-2006%20-%20Carga%20Horaria%20Talleres%20Computación%20-%20Gabinete%20Psicopedagógico%20-%20Odontólogos.pdf"
+    },
+    {
+      "id": "28",
+      "title": "Circular - Hora de Dictado de Clases Especiales",
+      "description": "Aclara criterios sobre la carga horaria y el horario de inicio de clases especiales en las instituciones educativas.",
+      "category": "normativas",
+      "type": "circular",
+      "date": "07/04/2022",
+      "downloadUrl": "https://geronimoserial.github.io/pdf-cge/CARGA%20HORARIA.pdf"
+    },
+    {
+      "id": "29",
+      "title": "Resolución N° 109/2003 - Actividades Prácticas y Orientación Laboral",
+      "description": "Dispone la extinción natural y la no inscripción de aspirantes a concursos docentes en espacios de actividades prácticas y orientación vocacional.",
+      "category": "normativas",
+      "type": "resolución",
+      "date": "10/03/2003",
+      "downloadUrl": "https://geronimoserial.github.io/pdf-cge/Resoluci%C3%B3n%20109-2003%20-%20No%20inscripci%C3%B3n%20de%20Aspirantes%20al%20Consurso%20de%20Ingreso%20a%20la%20Docencia%20-Activ.%20Pr%C3%A1cticas%20yu%20Orientaci%C3%B3n%20Vocacional-.pdf"
+    },
+    {
+      "id": "30",
+      "title": "Resolución Min. N° 4720/16 - Acuerdos Escolares de Convivencia",
+      "description": "Aprueba los lineamientos para la elaboración de acuerdos escolares de convivencia en los niveles Inicial y Primario.",
+      "category": "normativas",
+      "type": "resolución",
+      "date": "12/09/2016",
+      "downloadUrl": "https://geronimoserial.github.io/pdf-cge/2016-Res.%20Min.%20N%C2%BA4720-16_Acuerdos%20Escolares%20de%20Convivencia%20N.%20Inicial%20y%20N.%20Primario.pdf"
+    },
+    {
+      "id": "31",
+      "title": "Resolución Min. N° 4720/18 - Acuerdos Escolares de Convivencia",
+      "description": "Actualiza los lineamientos para los acuerdos escolares de convivencia en las instituciones educativas.",
+      "category": "normativas",
+      "type": "resolución",
+      "date": "05/06/2018",
+      "downloadUrl": "https://geronimoserial.github.io/pdf-cge/2018-Res.%20Min.%20N%C2%BA4720-18_Acuerdo%20Esc%20Convivencia.pdf"
+    },
+    {
+      "id": "32",
+      "title": "Resolución N° 716/00 - Uso del Edificio Escolar",
+      "description": "Especifica las condiciones que deben cumplirse para el uso adecuado del edificio escolar fuera del horario escolar.",
+      "category": "normativas",
+      "type": "resolución",
+      "date": "20/06/2000",
+      "downloadUrl": "https://geronimoserial.github.io/pdf-cge/716_00%20CGE.pdf"
+    },
+    {
+      "id": "33",
+      "title": "Resolución N° 225/06 - Carga Horaria de Profesores de Inglés",
+      "description": "Determina la carga horaria correspondiente a los profesores de inglés en las instituciones educativas.",
+      "category": "normativas",
+      "type": "resolución",
+      "date": "15/03/2006",
+      "downloadUrl": "https://geronimoserial.github.io/pdf-cge/DISPO%20225-15%20CARGA%20HORARIA.pdf"
+    },
+    {
+      "id": "34",
+      "title": "Resolución N° 910/21 - Acoso Virtual y Grooming",
+      "description": "Establece pautas institucionales para la prevención y abordaje del acoso virtual y el grooming en el ámbito educativo.",
+      "category": "normativas",
+      "type": "resolución",
+      "date": "10/05/2021",
+      "downloadUrl": "https://geronimoserial.github.io/pdf-cge/Res.%20Min.%20Nº9%2020-21_Guía%20GROOMING.pdf"
+    },
+    {
+      "id": "35",
+      "title": "Resolución N° 1805/14 - Consumo Problemático de Drogas",
+      "description": "Establece lineamientos para la prevención y abordaje del consumo problemático de sustancias en el ámbito escolar.",
+      "category": "normativas",
+      "type": "resolución",
+      "date": "22/08/2014",
+      "downloadUrl": "https://geronimoserial.github.io/pdf-cge/2014-Res.%20Min.%20Nº1805-14_Guía%20de%20intervención%20escolar%20ante%20el%20consumo%20problemático%20de%20drogas.pdf"
+    },
+    {
+      "id": "36",
+      "title": "Circular N° 5/07 - Normas para Educación Física",
+      "description": "Establece las normas que regulan el desarrollo del espacio curricular de Educación Física en las instituciones escolares.",
+      "category": "normativas",
+      "type": "circular",
+      "date": "15/03/2007",
+      "downloadUrl": "https://geronimoserial.github.io/pdf-cge/RESOLUCIÓN%20Nº%2066.pdf"
+    },
+    {
+      "id": "37",
+      "title": "Circular N° 26/10 - Educación Física: Aspectos Pedagógicos",
+      "description": "Orienta sobre aspectos pedagógicos y didácticos del espacio curricular de Educación Física en los distintos niveles educativos.",
+      "category": "normativas",
+      "type": "circular",
+      "date": "10/11/2010",
+      "downloadUrl": "https://geronimoserial.github.io/pdf-cge/CIRCULAR%2026_10-1.pdf"
+    },
+    {
+      "id": "38",
+      "title": "Resoluciones N° 123/03 y 149/04 - Designación y Licencia Art. 28°",
+      "description": "Regulan el procedimiento para la designación de directivos en padrón recurrido y las condiciones para otorgar licencia según el artículo 28°.",
+      "category": "normativas",
+      "type": "resolución",
+      "date": "25/04/2004",
+      "downloadUrl": "https://geronimoserial.github.io/pdf-cge/Res.%20123-03%20149-04.pdf"
+    },
+    {
+      "id": "40",
+      "title": "Resolución N° 275/04 - No Cómputo de Inasistencia en Perfeccionamiento Docente",
+      "description": "Establece que las jornadas de perfeccionamiento docente no serán consideradas como inasistencia.",
+      "category": "normativas",
+      "type": "resolución",
+      "date": "20/06/2004",
+      "downloadUrl": "https://geronimoserial.github.io/pdf-cge/Resolución%202752004%20-%20No%20Cómputo%20de%20Inasistencia.pdf"
+    },
+    {
+      "id": "41",
+      "title": "Disposición N° 441/08 - Régimen de Calificaciones",
+      "description": "Regula el régimen de calificaciones en las instituciones educativas, conforme a la Circular N.º 1/08.",
+      "category": "normativas",
+      "type": "disposición",
+      "date": "15/02/2008",
+      "downloadUrl": "https://geronimoserial.github.io/pdf-cge/Disposición%20N°%2044108%20-%20Régimen%20de%20Calificaciones.pdf"
+    },
+    {
+      "id": "43",
+      "title": "Régimen de Licencias Docentes",
+      "description": "Normativa que regula las licencias, permisos y justificación de inasistencias del personal docente.",
+      "category": "licencias",
+      "type": "reglamento",
+      "date": "1979",
+      "downloadUrl": "https://geronimoserial.github.io/pdf-cge/Regimen%20de%20Permisos%20y%20Licencias.pdf"
+    },
+    {
+      "id": "44",
+      "title": "Formulario - Toma de Posesión Titular",
+      "description": "Formulario oficial para registrar la toma de posesión de cargos titulares en el ámbito educativo.",
+      "category": "formularios",
+      "type": "formulario",
+      "date": "2025",
+      "downloadUrl": "https://geronimoserial.github.io/pdf-cge/formulario_toma_posesion_de_cargos.pdf"
+    },
+    {
+      "id": "45",
+      "title": "Formulario - Solicitud de Traslado Transitorio",
+      "description": "Formulario para solicitar el traslado transitorio de agentes dentro del sistema educativo.",
+      "category": "formularios",
+      "type": "formulario",
+      "date": "2025",
+      "downloadUrl": "https://geronimoserial.github.io/pdf-cge/Solicitud%20Traslado%20Transitorio.doc"
+    },
+    {
+      "id": "46",
+      "title": "Formulario - Solicitud de Licencia",
+      "description": "Formulario requerido para gestionar solicitudes de licencias por parte del personal educativo.",
+      "category": "licencias",
+      "type": "formulario",
+      "date": "2025",
+      "downloadUrl": "https://geronimoserial.github.io/pdf-cge/PLANILLA%20SOLICITUD%20DE%20RECONOCIMIENTOS%20MEDICOS.doc"
+    },
+    {
+      "id": "47",
+      "title": "Formulario - Planilla Mensual de Novedades JINes y Jardines",
+      "description": "Formulario mensual para registrar novedades en Jardines de Infantes y Jardines con plazas anexas.",
+      "category": "formularios",
+      "type": "formulario",
+      "date": "2025",
+      "downloadUrl": "https://geronimoserial.github.io/pdf-cge/PLANILLA%20MENSUAL%20DE%20NOVEDADES%20PARA%20JINES%20Y%20JARDINES%20CON%20PLAZAS%20ANEXAS.xls"
+    },
+    {
+      "id": "48",
+      "title": "Formulario - Planilla Mensual de Novedades",
+      "description": "Formulario utilizado para informar mensualmente las novedades del personal en establecimientos educativos.",
+      "category": "formularios",
+      "type": "formulario",
+      "date": "2025",
+      "downloadUrl": "https://geronimoserial.github.io/pdf-cge/PLANILLA%20MENSUAL%20DE%20NOVEDADES.xls"
+    },
+    {
+      "id": "49",
+      "title": "Formulario - Planilla Mensual de Actualización Matricular",
+      "description": "Formulario para informar la actualización mensual de matrícula en instituciones educativas.",
+      "category": "formularios",
+      "type": "formulario",
+      "date": "2025",
+      "downloadUrl": "https://geronimoserial.github.io/pdf-cge/PLANILLA%20MENSUAL%20DE%20ACTUAL.%20MATRICULAR.xls"
+    },
+    {
+      "id": "50",
+      "title": "Formulario - Ficha Individual del Agente",
+      "description": "Formulario con datos personales y laborales del agente educativo para uso administrativo.",
+      "category": "formularios",
+      "type": "formulario",
+      "date": "2025",
+      "downloadUrl": "https://geronimoserial.github.io/pdf-cge/PLANILLA%20FICHA%20INDIVIDUAL%20DEL%20AGENTE.doc"
+    },
+    {
+      "id": "51",
+      "title": "Formulario - Declaración Jurada de Cargos",
+      "description": "Formulario obligatorio para declarar todos los cargos docentes y no docentes que posee un agente.",
+      "category": "formularios",
+      "type": "formulario",
+      "date": "2024",
+      "downloadUrl": "https://geronimoserial.github.io/pdf-cge/Declaracion%20Jurada%20de%20Cargos.xls"
+    },
+    {
+      "id": "52",
+      "title": "Resolución 195/2024 - Ciclo Lectivo 2025",
+      "description": "Normativa que establece un mínimo de 190 días de clases para el ciclo lectivo 2025, incluyendo jornadas los días sábados.",
+      "category": "normativas",
+      "type": "resolución",
+      "date": "2024",
+      "downloadUrl": "https://geronimoserial.github.io/pdf-cge/Res.195.pdf"
+    },
+    {
+      "id": "53",
+      "title": "Decreto 2745/2014 - Licencia especial para estudios ginecológicos",
+      "description": "Otorga un día de licencia especial a mujeres dentro de la administración pública, con el objeto de facilitar la realización de estudios ginecológicos.",
+      "category": "normativas",
+      "type": "decreto",
+      "date": "2014",
+      "downloadUrl": "https://geronimoserial.github.io/pdf-cge/Licencia_Estudios_Ginecologicos.pdf"
+    },
+    {
+      "id": "54",
+      "title": "Decreto 1914/2020 - Licencia por violencia de género",
+      "description": "Establece licencias especiales para trabajadoras de la administración pública provincial en casos de violencia de género, con el objetivo de proteger y acompañar a la persona afectada.",
+      "category": "normativas",
+      "type": "decreto",
+      "date": "2020",
+      "downloadUrl": "https://geronimoserial.github.io/pdf-cge/Decreto_N%C2%B0_1914-20_VIOLENCIA_DE_GENERO.pdf"
+    },
+    {
+      "id": "55",
+      "title": "Planillas de baja - Circular 17/2010",
+      "description": "Brinda instrucciones para la tramitación de donaciones de inmuebles al Estado provincial, el procedimiento para su registro en inventario y la utilización de la planilla de baja correspondiente.",
+      "category": "circulares",
+      "type": "circular",
+      "date": "2010",
+      "downloadUrl": "https://geronimoserial.github.io/pdf-cge/Planilla_de_baja.pdf"
+    },
+    {
+      "id": "56",
+      "title": "Inasistencia Gremial - No cómputo de inasistencia a representantes gremiales",
+      "description": "Establece que no se computará inasistencia a los representantes gremiales y/o asociaciones gremiales cuando asistan a reuniones o congresos vinculantes.",
+      "category": "licencias",
+      "type": "licencia especial",
+      "date": "2024",
+      "downloadUrl": "https://geronimoserial.github.io/pdf-cge/Inasistencia_Gremiales.pdf"
+    },
+    {
+      "id": "57",
+      "title": "Resolución N° 5417-24 - Guía de orientación ante discriminación y violencias de género u orientación sexual",
+      "description": "Proporciona lineamientos para la orientación y abordaje de situaciones de discriminación y violencias relacionadas con género y orientación sexual.",
+      "category": "guías",
+      "type": "resolución",
+      "date": "2024",
+      "downloadUrl": "https://geronimoserial.github.io/pdf-cge/Resolucion_N_5417-24.pdf"
+    },
+    {
+      "id": "58",
+      "title": "Formulario - Declaración Jurada para Trámite de Salario Familiar y Asignaciones",
+      "description": "Formulario utilizado para gestionar trámites relacionados con salario familiar, asignaciones y beneficios sociales del personal.",
+      "category": "formularios",
+      "type": "formulario",
+      "date": "2024",
+      "downloadUrl": "https://geronimoserial.github.io/pdf-cge/Salario_Familiar.pdf"
+    },
+    {
+      "id": "59",
+      "title": "Resolución Ministerial N° 3956 - Hora Ampliada de la Jornada Escolar",
+      "description": "Establece la ampliación del horario de la jornada escolar para mejorar la cobertura educativa.",
+      "category": "normativas",
+      "type": "resolución",
+      "date": "2024",
+      "downloadUrl": "https://geronimoserial.github.io/pdf-cge/RMN_3956_HORA_AMPLIADA.pdf"
+    },
+    {
+      "id": "60",
+      "title": "Ley 26.965 - Educación en Contexto de Encierro",
+      "description": "Reconoce y garantiza el derecho a la educación de las personas privadas de libertad, estableciendo la organización del servicio educativo en contextos de encierro.",
+      "category": "normativas",
+      "type": "ley",
+      "date": "27/07/2011",
+      "downloadUrl": "https://consejogeneralctes.github.io/pdf-cge/LEY%2026965%20-%20EDUCACION%20EN%20CONTEXTO%20DE%20ENCIERRO.pdf"
+    },
+    {
+      "id": "61",
+      "title": "Ley Provincial 4917 - Jubilaciones",
+      "description": "Establece el régimen de jubilaciones y pensiones para el personal comprendido en la administración pública provincial.",
+      "category": "normativas",
+      "type": "ley",
+      "date": "15/12/2018",
+      "downloadUrl": "https://consejogeneralctes.github.io/pdf-cge/Ley%20Provincial%204917%20Jubilaciones.pdf"
+    },
+    {
+      "id": "62",
+      "title": "Ley 6244 - Imposición de Nombre",
+      "description": "Regula el proceso de selección y asignación de nombres a los establecimientos públicos dependientes del Estado Provincial que solo posean designación numérica o carezcan de denominación.",
+      "category": "normativas",
+      "type": "ley",
+      "date": "12/06/2013",
+      "downloadUrl": "https://consejogeneralctes.github.io/pdf-cge/Ley%206244%20Imposicion%20Nombre.pdf"
+    },
+    {
+      "id": "63",
+      "title": "Resolución Ministerial Nº 284/15 - Criterios Organizativos de la Modalidad EDyH Nivel Inicial y Primario",
+      "description": "Establece los criterios organizativos para la Modalidad de Educación Domiciliaria y Hospitalaria en los niveles Inicial y Primario.",
+      "category": "normativas",
+      "type": "resolución",
+      "date": "10/03/2015",
+      "downloadUrl": "https://consejogeneralctes.github.io/pdf-cge/Res.%20Min.%20Nº%20284-15%20Criterios%20organizativos%20de%20la%20Modalidad%20EDyH%20Nivel%20Inicial%20y%20Primario.pdf"
+    },
+    {
+      "id": "64",
+      "title": "Resolución Ministerial Nº 2513/19 - Protocolo de Ingreso de Docentes de Apoyo a la Integración Escolar",
+      "description": "Aprueba el protocolo para el ingreso y desempeño de los Docentes de Apoyo a la Integración Escolar en los distintos niveles educativos.",
+      "category": "normativas",
+      "type": "resolución",
+      "date": "05/09/2019",
+      "downloadUrl": "https://consejogeneralctes.github.io/pdf-cge/2019-Res.%20Min.%20N°2513-19%20Protocolo%20de%20Ingreso%20Docentes%20de%20Apoyo%20a%20la%20Integración%20Escolar.pdf"
+    },
+    {
+      "id": "65",
+      "title": "Resolución Ministerial Nº 3957/22 - Marco Pedagógico e Institucional de Extensión Horaria",
+      "description": "Establece el marco pedagógico e institucional para la implementación de la extensión de la jornada horaria en las instituciones educativas.",
+      "category": "normativas",
+      "type": "resolución",
+      "date": "22/12/2022",
+      "downloadUrl": "https://consejogeneralctes.github.io/pdf-cge/2022-Res. Min. N°3957-22_Marco Pedagógico e Institucional de extensión horaria.pdf"
+    },
+    {
+      "id": "66",
+      "title": "Instructivo para Solicitud de Traslado Transitorio",
+      "description": "Brinda las pautas y procedimientos para la solicitud de traslado transitorio del personal docente dentro del sistema educativo provincial.",
+      "category": "guias",
+      "type": "instructivo",
+      "date": "03/02/2021",
+      "downloadUrl": "https://consejogeneralctes.github.io/pdf-cge/Instruct%20para%20Solic%20de%20Trasl%20Transitorio.pdf"
+    },
+    {
+      "id": "67",
+      "title": "Ceremonial y Protocolo - Ministerio de Educación",
+      "description": "Documento guía que establece normas de ceremonial, protocolo y precedencia institucional para actos oficiales y eventos organizados por el Ministerio de Educación.",
+      "category": "guias",
+      "type": "manual",
+      "date": "14/09/2018",
+      "downloadUrl": "https://consejogeneralctes.github.io/pdf-cge/Ceremonial%20y%20Protocolo%20Ministerio%20Educacion.pdf"
+    },
+    {
+      "id": "70",
+      "title": "Ley N° 6494 - Feriado por Fundación de Localidades",
+      "description": "Declara Feriado Provincial en cada localidad de la Provincia de Corrientes el día de su fundación, con alcance para la administración pública y el sector educativo.",
+      "category": "normativas",
+      "type": "ley",
+      "date": "29/09/2021",
+      "downloadUrl": "https://consejogeneralctes.github.io/pdf-cge/Ley6494.pdf%20Feriados%20Fundacion.pdf"
+    },
+    {
+      "id": "71",
+      "title": "Decreto N° 2580/86 - Calendario de Feriados por Fundación de Localidades",
+      "description": "Establece el calendario y la reglamentación para la aplicación de la Ley N° 6494, fijando las fechas de feriado en cada localidad de la provincia por su aniversario fundacional.",
+      "category": "normativas",
+      "type": "decreto",
+      "date": "19/06/1986",
+      "downloadUrl": "https://consejogeneralctes.github.io/pdf-cge/decreto%20feriados%20dia%20de%20fundacion.pdf"
+    },
+    {
+      "id": "72",
+      "title": "Concepto Profesional - CGE",
+      "description": "Hoja de Concepto Profesional para Docentes y Directivos. Documento oficial emitido por el Consejo General de Educación.",
+      "category": "formularios",
+      "type": "manual",
+      "date": "20/11/2025",
+      "downloadUrl": "https://consejogeneralctes.github.io/pdf-cge/concepto_profesional_2025.docx"
+    },
+    {
+      "id": "73",
+      "title": "RM 4706-25 - Calendario Escolar 2026",
+      "description": "Normativa vigente que establece el calendario escolar para el ciclo lectivo 2026.",
+      "category": "normativas",
+      "type": "resolución",
+      "date": "01/01/2026",
+      "downloadUrl": "https://consejogeneralctes.github.io/pdf-cge/RM%204706-25%20-%20Calendario%20Escolar%202026.pdf"
+    }
+  ]
+}

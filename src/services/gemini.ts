@@ -20,7 +20,7 @@ export class GeminiService {
     filename: string,
     userTitle: string,
   ): Promise<MetadataSuggestion> {
-    const model = this.client.getGenerativeModel({ model: 'gemini-1.5-flash' });
+    const model = this.client.getGenerativeModel({ model: 'gemini-2.5-flash' });
 
     const prompt = `
 Eres un asistente del Consejo General de Educación de Corrientes, Argentina.
